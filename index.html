@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Subrat Laga | Mentor | ERP Guidance | Career Growth</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#ffffff;
+    color:#1e293b;
+}
+
+/* NAVBAR */
+
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    background:rgba(255,255,255,.95);
+    backdrop-filter:blur(10px);
+    box-shadow:0 2px 10px rgba(0,0,0,.05);
+    z-index:1000;
+}
+
+.nav-container{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px;
+}
+
+.logo{
+    color:#2563eb;
+    font-size:24px;
+    font-weight:700;
+}
+
+.nav-links a{
+    text-decoration:none;
+    margin-left:25px;
+    color:#334155;
+    font-weight:500;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:120px 20px 80px;
+    background:
+    linear-gradient(135deg,#ffffff 0%,
+    #eff6ff 40%,
+    #dbeafe 100%);
+}
+
+.hero-content{
+    max-width:1000px;
+}
+
+.hero h1{
+    font-size:4.5rem;
+    color:#1d4ed8;
+    margin-bottom:10px;
+}
+
+.hero h2{
+    color:#2563eb;
+    font-weight:600;
+    margin-bottom:25px;
+}
+
+.tagline{
+    font-size:2rem;
+    font-weight:700;
+    max-width:900px;
+    margin:auto;
+    line-height:1.4;
+    margin-bottom:25px;
+}
+
+.subtitle{
+    color:#64748b;
+    font-size:1.1rem;
+    margin-bottom:40px;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:600;
+    margin:10px;
+    transition:.3s;
+}
+
+.primary{
+    background:#2563eb;
+    color:white;
+}
+
+.primary:hover{
+    background:#1d4ed8;
+}
+
+.secondary{
+    border:2px solid #2563eb;
+    color:#2563eb;
+}
+
+.secondary:hover{
+    background:#2563eb;
+    color:white;
+}
+
+/* SECTION */
+
+section{
+    padding:90px 8%;
+}
+
+.section-title{
+    font-size:2.5rem;
+    color:#1d4ed8;
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.about{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    color:#64748b;
+    line-height:2;
+}
+
+/* CARDS */
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.3s;
+    border-top:4px solid #2563eb;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#2563eb;
+}
+
+.card p{
+    color:#64748b;
+    line-height:1.8;
+}
+
+/* TRAINING */
+
+.training{
+    background:#f8fafc;
+}
+
+.training-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.training-item{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    font-weight:600;
+    box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+
+/* CONTACT */
+
+.contact-box{
+    background:#f8fafc;
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    padding:40px;
+    border-radius:25px;
+}
+
+.contact-box img{
+    width:280px;
+    max-width:100%;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.contact-box a{
+    color:#2563eb;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0f172a;
+    color:#fff;
+    text-align:center;
+    padding:40px 20px;
+}
+
+footer p{
+    color:#cbd5e1;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.7rem;
+}
+
+.hero h2{
+    font-size:1rem;
+}
+
+.tagline{
+    font-size:1.3rem;
+}
+
+.nav-links{
+    display:none;
+}
+
+.section-title{
+    font-size:2rem;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="nav-container">
+<div class="logo">Subrat Laga</div>
+
+<div class="nav-links">
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#training">Training</a>
+<a href="#contact">Contact</a>
+</div>
+</div>
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>🚀 Subrat Laga</h1>
+
+<h2>Infor LN Technical Consultant | Mentor | Career Growth Partner</h2>
+
+<div class="tagline">
+Accelerate Your Career with Expert Mentoring and Practical Guidance
+</div>
+
+<div class="subtitle">
+Resume Reviews • Mock Interviews • LinkedIn Optimization • Training • ERP Queries • ERP Solutions • Career Growth
+</div>
+
+<a href="#services" class="btn primary">Explore Services</a>
+<a href="#contact" class="btn secondary">Contact Me</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about">
+
+I am an experienced Infor LN Technical Consultant helping students, job seekers, ERP professionals, and working professionals achieve their career goals through mentoring, guidance, and practical knowledge sharing.
+
+I provide independent part-time support for career development, resume reviews, mock interviews, ERP learning, technical guidance, and professional growth.
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>📄 Resume Reviews</h3>
+<p>ATS-friendly resumes to improve recruiter visibility.</p>
+</div>
+
+<div class="card">
+<h3>🎯 Mock Interviews</h3>
+<p>Technical and HR interview preparation sessions.</p>
+</div>
+
+<div class="card">
+<h3>💼 LinkedIn Optimization</h3>
+<p>Improve professional branding and online presence.</p>
+</div>
+
+<div class="card">
+<h3>🎓 Training</h3>
+<p>Hands-on learning and one-on-one mentoring.</p>
+</div>
+
+<div class="card">
+<h3>❓ ERP Queries</h3>
+<p>Get answers to technical and ERP-related questions.</p>
+</div>
+
+<div class="card">
+<h3>🚀 ERP Solutions</h3>
+<p>Guidance for ERP concepts, troubleshooting, and best practices.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="training" id="training">
+
+<h2 class="section-title">Training Topics</h2>
+
+<div class="training-list">
+
+<div class="training-item">Infor LN</div>
+<div class="training-item">Baan 4GL</div>
+<div class="training-item">SQL Basics</div>
+<div class="training-item">ERP Concepts</div>
+<div class="training-item">Report Development</div>
+<div class="training-item">Troubleshooting</div>
+<div class="training-item">Career Preparation</div>
+<div class="training-item">Interview Skills</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Let's Connect</h2>
+
+<div class="contact-box">
+
+<h3>💬 Have Questions?</h3>
+
+<br>
+
+<p>
+Need help with training, career guidance, mock interviews,
+resume reviews, ERP queries, ERP solutions, or LinkedIn optimization?
+</p>
+
+<br>
+
+<p><strong>Feel free to message me.</strong></p>
+
+<br><br>
+
+<img src="whatsapp-qr.jpg" alt="WhatsApp QR">
+
+<br><br>
+
+<p>
+📱 Scan the WhatsApp QR code to connect directly.
+</p>
+
+<br><br>
+
+<p>
+📧
+<a href="mailto:subratlaga@outlook.com">
+subratlaga@outlook.com
+</a>
+</p>
+
+<br>
+
+<p>
+📧
+<a href="mailto:subratlaga999@gmail.com">
+subratlaga999@gmail.com
+</a>
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>Learn • Build • Grow • Succeed</h3>
+
+<br>
+
+<p>
+Training • ERP Queries • ERP Solutions • Resume Reviews • Mock Interviews • Career Growth
+</p>
+
+<br>
+
+<p>© 2026 Subrat Laga</p>
+
+</footer>
+
+</body>
+</html>
